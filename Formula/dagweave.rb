@@ -2,28 +2,28 @@
 class Dagweave < Formula
   desc "Run Argo Workflows locally"
   homepage "https://dagweave.com/local/"
-  version "0.1.0-rc.8"
+  version "0.1.0-rc.9"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.8/dagweave-darwin-arm64"
-      sha256 "d7fb0ab99e6f85edf4c0b9ddea35603daf66db162891bd24fc9d19a2c0d9edf4"
+      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.9/dagweave-darwin-arm64"
+      sha256 "ebc8ebeda5e41b23b145dbd7acec27da1f5c0561e27c2d0b1fdd8451584765c3"
     end
     on_intel do
-      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.8/dagweave-darwin-amd64"
-      sha256 "7570f88b4ef527bd179789e9894ea5ee9e0e1a86c21b4364c83a950286a091dc"
+      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.9/dagweave-darwin-amd64"
+      sha256 "bd1801c16875f8803135ddcab15efc0b16ec2399af1af9c8c25078a8f1a17011"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.8/dagweave-linux-arm64"
-      sha256 "7a883c78bf743851d15f6e5aeab9aaa3c086de71c4574aaf3f3978ebb6311ef7"
+      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.9/dagweave-linux-arm64"
+      sha256 "494a07d587e6a7bbd7221e1e32783531eb9296715a957044987d56a417b0c35d"
     end
     on_intel do
-      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.8/dagweave-linux-amd64"
-      sha256 "336d2e3da953adefad73e56d5c687ba22a5ec65ec4067d2b8f7d8c7b76d1b1c1"
+      url "https://github.com/dagweave/local-releases/releases/download/v0.1.0-rc.9/dagweave-linux-amd64"
+      sha256 "59cbb056f97fc83f90eb2a7d3b180bfaf9b42090816a49b5b6b028f0865331f7"
     end
   end
 
